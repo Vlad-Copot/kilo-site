@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vlad-copot.github.io/kilo-site/sitemap.xml
